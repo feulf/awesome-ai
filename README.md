@@ -20,6 +20,7 @@ Table of Contents
 * [Communities](#communities)
 
 ## Apps
+- [IdeaHunter](https://ideahunter.today/), AI research for finding demand-backed app and micro-SaaS ideas
 - [MacGPT](https://goodsnooze.gumroad.com/l/menugpt), simple native MacOS popup for ChatGPT
 - [Text Assistant](https://goodsnooze.gumroad.com/l/textassistant), create prompt for your favorite use case
 
